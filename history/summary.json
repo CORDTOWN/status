@@ -4,16 +4,16 @@
     "url": "https://tumblr.cord.town/",
     "icon": "https://icons.duckduckgo.com/ip3/tumblr.cord.town.ico",
     "slug": "tumblr-cord-town",
-    "status": "down",
+    "status": "up",
     "uptime": "98.23%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "90.77%",
-    "uptimeYear": "92.94%",
+    "uptimeDay": "97.64%",
+    "uptimeWeek": "99.66%",
+    "uptimeMonth": "90.69%",
+    "uptimeYear": "92.93%",
     "time": 422,
-    "timeDay": 488,
-    "timeWeek": 737,
-    "timeMonth": 473,
+    "timeDay": 336,
+    "timeWeek": 709,
+    "timeMonth": 474,
     "timeYear": 386,
     "dailyMinutesDown": {
       "2026-09-04": 267,
@@ -88,7 +88,7 @@
       "2026-11-30": 227,
       "2026-12-02": 1078,
       "2026-12-01": 27,
-      "2026-12-20": 0
+      "2026-12-20": 34
     }
   }
 ]
